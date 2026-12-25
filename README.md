@@ -1,3 +1,3 @@
 # Images for @thedailyetf
 
-Pictures used in the posts of [@thedailyetf](https://www.threads.net/@thedailyetf) on Threads. This repository is public, so keep only post images here.
+Pictures and videos used in the posts of [@thedailyetf](https://www.threads.net/@thedailyetf) on Threads and Instagram. This repository is public, so keep only post images and videos here.
